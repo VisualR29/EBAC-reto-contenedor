@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RETO - EBAC</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./main.css">
+</head>
+
+<body>
+    <main class="container my-5">
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="card product-card">
+                    <img src="./src/tesla-model-s.png"
+                        alt="Tesla Model S"
+                        class="card-img-top product-card__image">
+                    <div class="card-body product-card__body">
+                        <h3 class="card-title">Tesla Model S</h3>
+                        <p class="card-text">Año: 2024</p>
+                        <p class="card-text">Autonomía: 650 km</p>
+                        <p class="card-text price">$89,990</p>
+                        <button type="button" class="btn btn-primary product-card__button w-100" data-bs-toggle="modal"
+                            data-bs-target="#productModal1">
+                            Ver Especificaciones
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card product-card">
+                    <img src="./src/bmw-ix.png"
+                        alt="BMW iX"
+                        class="card-img-top product-card__image">
+                    <div class="card-body product-card__body">
+                        <h3 class="card-title">BMW iX</h3>
+                        <p class="card-text">Año: 2024</p>
+                        <p class="card-text">Autonomía: 580 km</p>
+                        <p class="card-text price">$95,500</p>
+                        <button type="button" class="btn btn-primary product-card__button w-100" data-bs-toggle="modal"
+                            data-bs-target="#productModal2">
+                            Ver Especificaciones
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card product-card">
+                    <img src="./src/audi-e-tron-gt.png"
+                        alt="Audi e-tron GT"
+                        class="card-img-top product-card__image">
+                    <div class="card-body product-card__body">
+                        <h3 class="card-title">Audi e-tron GT</h3>
+                        <p class="card-text">Año: 2024</p>
+                        <p class="card-text">Autonomía: 520 km</p>
+                        <p class="card-text price">$102,400</p>
+                        <button type="button" class="btn btn-primary product-card__button w-100" data-bs-toggle="modal"
+                            data-bs-target="#productModal3">
+                            Ver Especificaciones
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal fade" id="productModal1" tabindex="-1" aria-labelledby="productModal1Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="productModal1Label">Tesla Model S - Especificaciones Completas</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="./src/tesla-model-s-detailed.png"
+                                alt="Tesla Model S"
+                                class="img-fluid product-modal__image">
+                        </div>
+                        <div class="col-md-6 product-modal__details">
+                            <h4>Información General</h4>
+                            <p><strong>Modelo:</strong> Tesla Model S</p>
+                            <p><strong>Año:</strong> 2024</p>
+                            <p><strong>Precio:</strong> $89,990</p>
+                            <p><strong>Tipo:</strong> Sedán Eléctrico de Lujo</p>
+
+                            <h4>Especificaciones Técnicas</h4>
+                            <ul>
+                                <li>Motor: Dual Motor All-Wheel Drive</li>
+                                <li>Potencia: 670 hp</li>
+                                <li>Autonomía: 650 km (EPA)</li>
+                                <li>Aceleración: 0-100 km/h en 3.1s</li>
+                                <li>Velocidad máxima: 250 km/h</li>
+                                <li>Tiempo de carga: 15 min (10-80%)</li>
+                                <li>Pantalla táctil: 17" con navegación premium</li>
+                                <li>Piloto automático avanzado incluido</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="productModal2" tabindex="-1" aria-labelledby="productModal2Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="productModal2Label">BMW iX - Especificaciones Completas</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="./src/bmw-ix-detailed.png"
+                                alt="BMW iX"
+                                class="img-fluid product-modal__image">
+                        </div>
+                        <div class="col-md-6 product-modal__details">
+                            <h4>Información General</h4>
+                            <p><strong>Modelo:</strong> BMW iX</p>
+                            <p><strong>Año:</strong> 2024</p>
+                            <p><strong>Precio:</strong> $95,500</p>
+                            <p><strong>Tipo:</strong> SUV Eléctrico Premium</p>
+
+                            <h4>Especificaciones Técnicas</h4>
+                            <ul>
+                                <li>Motor: Dual Motor xDrive</li>
+                                <li>Potencia: 516 hp</li>
+                                <li>Autonomía: 580 km (WLTP)</li>
+                                <li>Aceleración: 0-100 km/h en 4.6s</li>
+                                <li>Velocidad máxima: 200 km/h</li>
+                                <li>Tiempo de carga: 35 min (10-80%)</li>
+                                <li>Sistema iDrive 8 con pantalla curva</li>
+                                <li>Suspensión neumática adaptativa</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="productModal3" tabindex="-1" aria-labelledby="productModal3Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="productModal3Label">Audi e-tron GT - Especificaciones Completas</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="./src/audi-e-tron-gt-detailed.png"
+                                alt="Audi e-tron GT"
+                                class="img-fluid product-modal__image">
+                        </div>
+                        <div class="col-md-6 product-modal__details">
+                            <h4>Información General</h4>
+                            <p><strong>Modelo:</strong> Audi e-tron GT</p>
+                            <p><strong>Año:</strong> 2024</p>
+                            <p><strong>Precio:</strong> $102,400</p>
+                            <p><strong>Tipo:</strong> Gran Turismo Eléctrico</p>
+
+                            <h4>Especificaciones Técnicas</h4>
+                            <ul>
+                                <li>Motor: Dual Motor quattro</li>
+                                <li>Potencia: 590 hp (modo boost)</li>
+                                <li>Autonomía: 520 km (WLTP)</li>
+                                <li>Aceleración: 0-100 km/h en 3.3s</li>
+                                <li>Velocidad máxima: 245 km/h</li>
+                                <li>Tiempo de carga: 22.5 min (5-80%)</li>
+                                <li>Suspensión neumática adaptativa</li>
+                                <li>Sistema de sonido Bang & Olufsen</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
